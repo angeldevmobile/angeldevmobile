@@ -22,6 +22,24 @@
       <feGaussianBlur stdDeviation="3" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <linearGradient id="cone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <!-- name reveals left to right once -->
+    <clipPath id="reveal">
+      <rect x="40" y="110" width="560" height="80">
+        <animate attributeName="width" from="0" to="560" dur="1.3s" begin="0.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.3 0.7 0.2 1"/>
+      </rect>
+    </clipPath>
+    <!-- terminal command types itself, holds, then clears -->
+    <clipPath id="typing">
+      <rect x="82" y="284" width="190" height="24">
+        <animate attributeName="width" dur="7s" begin="0s" repeatCount="indefinite" calcMode="discrete"
+          values="0;8;16;24;32;40;48;56;64;72;80;88;96;104;112;120;128;136;144;152;160;180;0"
+          keyTimes="0.0;0.03;0.06;0.09;0.12;0.15;0.18;0.21;0.24;0.27;0.3;0.33;0.36;0.39;0.42;0.45;0.48;0.51;0.54;0.57;0.6;0.95;1"/>
+      </rect>
+    </clipPath>
     <style>
       .tw { animation: tw 3.2s ease-in-out infinite; }
       .tw2 { animation: tw 4.6s ease-in-out infinite 1.2s; }
@@ -29,15 +47,6 @@
       @keyframes tw { 0%,100% { opacity: .25 } 50% { opacity: 1 } }
       .pulse { animation: pulse 2.4s ease-in-out infinite; }
       @keyframes pulse { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
-      .star { animation: shoot 9s linear infinite 2s; opacity: 0; }
-      @keyframes shoot {
-        0% { transform: translate(0,0); opacity: 0 }
-        2% { opacity: 1 }
-        8% { transform: translate(-260px,90px); opacity: 0 }
-        100% { transform: translate(-260px,90px); opacity: 0 }
-      }
-      .cursor { animation: blink 1.1s steps(1) infinite; }
-      @keyframes blink { 50% { opacity: 0 } }
       text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
     </style>
@@ -45,7 +54,9 @@
 
   <!-- sky -->
   <rect width="1200" height="340" rx="18" fill="url(#sky)"/>
-  <rect width="1200" height="340" rx="18" fill="url(#halo)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#halo)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="6s" repeatCount="indefinite"/>
+  </rect>
 
   <!-- stars -->
   <g fill="#e2e8f0">
@@ -67,9 +78,15 @@
 
   <!-- Orion constellation over the peak -->
   <g stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1" fill="none">
-    <polyline points="852,46 874,70 898,62 922,74 944,52"/>
-    <polyline points="874,70 868,100"/>
-    <polyline points="922,74 930,104"/>
+    <polyline points="852,46 874,70 898,62 922,74 944,52" pathLength="1" stroke-dasharray="1">
+      <animate attributeName="stroke-dashoffset" from="1" to="0" dur="2s" begin="0.4s" fill="freeze"/>
+    </polyline>
+    <polyline points="874,70 868,100" pathLength="1" stroke-dasharray="1">
+      <animate attributeName="stroke-dashoffset" from="1" to="0" dur="0.8s" begin="1.6s" fill="freeze"/>
+    </polyline>
+    <polyline points="922,74 930,104" pathLength="1" stroke-dasharray="1">
+      <animate attributeName="stroke-dashoffset" from="1" to="0" dur="0.8s" begin="1.9s" fill="freeze"/>
+    </polyline>
   </g>
   <g fill="#67e8f9" filter="url(#glow)">
     <circle cx="852" cy="46" r="2.2" class="pulse"/>
@@ -82,13 +99,46 @@
   </g>
 
   <!-- shooting star -->
-  <line class="star" x1="1100" y1="20" x2="1150" y2="4" stroke="#e0f2fe" stroke-width="1.6" stroke-linecap="round"/>
+  <g stroke="#e0f2fe" stroke-width="1.6" stroke-linecap="round" opacity="0">
+    <line x1="1100" y1="20" x2="1150" y2="4"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0;-260,90;-260,90" keyTimes="0;0.08;1" dur="9s" begin="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.02;0.08;1" dur="9s" begin="2s" repeatCount="indefinite"/>
+  </g>
+  <g stroke="#e0f2fe" stroke-width="1.2" stroke-linecap="round" opacity="0">
+    <line x1="760" y1="14" x2="800" y2="2"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0;-200,70;-200,70" keyTimes="0;0.07;1" dur="13s" begin="6.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.02;0.07;1" dur="13s" begin="6.5s" repeatCount="indefinite"/>
+  </g>
 
   <!-- far range -->
   <polygon fill="#0c2236" points="0,250 70,214 140,236 230,190 320,228 400,200 470,226 560,182 650,220 720,196 800,214 880,170 960,212 1040,186 1120,218 1200,196 1200,340 0,340"/>
 
   <!-- beam from the summit -->
   <rect x="893" y="20" width="10" height="114" fill="url(#beam)" opacity="0.55" class="pulse"/>
+
+  <!-- lighthouse searchlights sweeping from the summit -->
+  <g opacity="0.5">
+    <polygon points="898,124 1220,92 1220,150" fill="url(#cone)">
+      <animateTransform attributeName="transform" type="rotate" values="-8 898 124;-62 898 124;-8 898 124" dur="7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </polygon>
+    <polygon points="898,124 1220,92 1220,150" fill="url(#cone)">
+      <animateTransform attributeName="transform" type="rotate" values="188 898 124;242 898 124;188 898 124" dur="7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </polygon>
+  </g>
+
+  <!-- drone crossing the valley -->
+  <g>
+    <animateMotion dur="16s" repeatCount="indefinite" path="M1260,150 C1100,110 980,190 820,160 S560,120 420,170 S200,150 -60,130"/>
+    <rect x="-9" y="-2" width="18" height="4" rx="2" fill="#94a3b8"/>
+    <rect x="-13" y="-5" width="8" height="1.6" rx="0.8" fill="#cbd5e1"/>
+    <rect x="5" y="-5" width="8" height="1.6" rx="0.8" fill="#cbd5e1"/>
+    <circle cx="0" cy="3.5" r="1.8" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0.2;1" dur="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-8" cy="0" r="1.3" fill="#f87171">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
 
   <!-- main range, low poly -->
   <g>
@@ -112,7 +162,29 @@
 
   <!-- valley floor with a data river -->
   <polygon fill="#081a2a" points="0,310 200,292 420,300 640,288 860,298 1060,286 1200,296 1200,340 0,340"/>
-  <path d="M0,322 C180,312 300,330 470,318 S760,306 900,318 S1100,326 1200,314" fill="none" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.6" stroke-dasharray="2 8" class="pulse"/>
+  <path d="M0,322 C180,312 300,330 470,318 S760,306 900,318 S1100,326 1200,314" fill="none" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.6" stroke-dasharray="2 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-100" dur="4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- data particles rising from the valley -->
+  <g fill="#67e8f9">
+    <circle cx="700" cy="300" r="1.6" opacity="0">
+      <animate attributeName="cy" values="300;200" dur="5s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0" dur="5s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="820" cy="300" r="1.3" opacity="0">
+      <animate attributeName="cy" values="300;210" dur="6s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0" dur="6s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960" cy="300" r="1.5" opacity="0">
+      <animate attributeName="cy" values="300;190" dur="5.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0" dur="5.5s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="300" r="1.2" opacity="0">
+      <animate attributeName="cy" values="300;220" dur="4.5s" begin="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0" dur="4.5s" begin="2.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
 
   <!-- town lights -->
   <g fill="#fbbf24" opacity="0.8">
@@ -127,7 +199,7 @@
 
   <!-- text -->
   <text x="64" y="104" class="mono" font-size="15" fill="#22d3ee" letter-spacing="2">// FULL STACK &amp; SYSTEMS DEVELOPER</text>
-  <text x="62" y="168" font-size="62" font-weight="800" fill="#f8fafc" letter-spacing="-1">Angel Zapata</text>
+  <text clip-path="url(#reveal)" x="62" y="168" font-size="62" font-weight="800" fill="#f8fafc" letter-spacing="-1">Angel Zapata</text>
   <text x="64" y="208" font-size="20" fill="#94a3b8">Rust desktop apps · AI agents in production · 3D on the web</text>
 
   <!-- chips -->
@@ -142,7 +214,14 @@
     <text x="445" y="253" text-anchor="middle" fill="#67e8f9">BBVA Perú</text>
   </g>
 
-  <text x="64" y="300" class="mono" font-size="14" fill="#64748b">$ open angelzapata.dev<tspan class="cursor" fill="#22d3ee"> _</tspan></text>
+  <text x="64" y="300" class="mono" font-size="14" fill="#64748b">$</text>
+  <text clip-path="url(#typing)" x="82" y="300" class="mono" font-size="14" fill="#94a3b8">open angelzapata.dev</text>
+  <text x="86" y="300" class="mono" font-size="14" fill="#22d3ee">_
+    <animate attributeName="x" dur="7s" begin="0s" repeatCount="indefinite" calcMode="discrete"
+      values="84;92;100;108;116;124;132;140;148;156;164;172;180;188;196;204;212;220;228;236;244;244;86"
+      keyTimes="0.0;0.03;0.06;0.09;0.12;0.15;0.18;0.21;0.24;0.27;0.3;0.33;0.36;0.39;0.42;0.45;0.48;0.51;0.54;0.57;0.6;0.95;1"/>
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" calcMode="discrete"/>
+  </text>
 
   <!-- frame -->
   <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#22d3ee" stroke-opacity="0.18"/>
