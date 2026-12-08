@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Highlights: ~80% adoption of my AI agent at BBVA, 7K+ queries a month, 5 products shipped, AI Wizard recognition">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#071426"/><stop offset="1" stop-color="#040b16"/>
+  </linearGradient>
+  <linearGradient id="num" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#67e8f9"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="2.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+<g>
+      <rect x="0.5" y="0.5" width="284" height="199" rx="14" fill="url(#bg)" stroke="#1e3a52"/>
+      <rect x="24" y="0.5" width="48" height="3" rx="1.5" fill="#22d3ee"/>
+      <text x="24" y="40" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1.5" fill="#22d3ee">AI AGENT · BBVA</text>
+      <text x="24" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="url(#num)" letter-spacing="-1">~80%</text>
+      <circle cx="239" cy="82" r="17" fill="none" stroke="#1e293b" stroke-width="5"/>
+      <circle cx="239" cy="82" r="17" fill="none" stroke="#22d3ee" stroke-width="5" stroke-linecap="round"
+        stroke-dasharray="106.81415022205297" stroke-dashoffset="21.362830044410597" transform="rotate(-90 239 82)" filter="url(#glow)">
+        <animate attributeName="stroke-dashoffset" from="106.81415022205297" to="21.362830044410597" dur="1.6s" begin="0s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      </circle>
+      <text x="24" y="140" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">adoption across the branch network,</text><text x="24" y="161" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">scaled to BBVA Holding Spain</text>
+    </g>
+<g>
+      <rect x="305.5" y="0.5" width="284" height="199" rx="14" fill="url(#bg)" stroke="#1e3a52"/>
+      <rect x="329" y="0.5" width="48" height="3" rx="1.5" fill="#34d399"/>
+      <text x="329" y="40" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1.5" fill="#34d399">QUERIES / MONTH</text>
+      <text x="329" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="url(#num)" letter-spacing="-1">7K+</text>
+      <rect x="520" y="89" width="4" height="10" rx="1.5" fill="#34d399" opacity="0.35">
+        <animate attributeName="height" from="0" to="10" dur="0.50s" begin="0s" fill="freeze"/>
+        <animate attributeName="y" from="99" to="89" dur="0.50s" begin="0s" fill="freeze"/></rect><rect x="527" y="83" width="4" height="16" rx="1.5" fill="#34d399" opacity="0.44999999999999996">
+        <animate attributeName="height" from="0" to="16" dur="0.62s" begin="0s" fill="freeze"/>
+        <animate attributeName="y" from="99" to="83" dur="0.62s" begin="0s" fill="freeze"/></rect><rect x="534" y="86" width="4" height="13" rx="1.5" fill="#34d399" opacity="0.55">
+        <animate attributeName="height" from="0" to="13" dur="0.74s" begin="0s" fill="freeze"/>
+        <animate attributeName="y" from="99" to="86" dur="0.74s" begin="0s" fill="freeze"/></rect><rect x="541" y="77" width="4" height="22" rx="1.5" fill="#34d399" opacity="0.65">
+        <animate attributeName="height" from="0" to="22" dur="0.86s" begin="0s" fill="freeze"/>
+        <animate attributeName="y" from="99" to="77" dur="0.86s" begin="0s" fill="freeze"/></rect><rect x="548" y="80" width="4" height="19" rx="1.5" fill="#34d399" opacity="0.75">
+        <animate attributeName="height" from="0" to="19" dur="0.98s" begin="0s" fill="freeze"/>
+        <animate attributeName="y" from="99" to="80" dur="0.98s" begin="0s" fill="freeze"/></rect><rect x="555" y="71" width="4" height="28" rx="1.5" fill="#34d399" opacity="0.85">
+        <animate attributeName="height" from="0" to="28" dur="1.10s" begin="0s" fill="freeze"/>
+        <animate attributeName="y" from="99" to="71" dur="1.10s" begin="0s" fill="freeze"/></rect><rect x="562" y="65" width="4" height="34" rx="1.5" fill="#34d399" opacity="0.9500000000000001">
+        <animate attributeName="height" from="0" to="34" dur="1.22s" begin="0s" fill="freeze"/>
+        <animate attributeName="y" from="99" to="65" dur="1.22s" begin="0s" fill="freeze"/></rect>
+      <text x="329" y="140" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">answered by that agent, with</text><text x="329" y="161" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">75% faster operational lookups</text>
+    </g>
+<g>
+      <rect x="610.5" y="0.5" width="284" height="199" rx="14" fill="url(#bg)" stroke="#1e3a52"/>
+      <rect x="634" y="0.5" width="48" height="3" rx="1.5" fill="#a78bfa"/>
+      <text x="634" y="40" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1.5" fill="#a78bfa">SHIPPED</text>
+      <text x="634" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="url(#num)" letter-spacing="-1">5</text>
+      <circle cx="825" cy="82" r="4" fill="#a78bfa" opacity="1">
+        <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0s" fill="freeze"/></circle><circle cx="837" cy="82" r="4" fill="#a78bfa" opacity="1">
+        <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0s" fill="freeze"/></circle><circle cx="849" cy="82" r="4" fill="#a78bfa" opacity="1">
+        <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0s" fill="freeze"/></circle><circle cx="861" cy="82" r="4" fill="#a78bfa" opacity="0.45">
+        <animate attributeName="opacity" from="0" to="0.45" dur="1.0s" begin="0s" fill="freeze"/></circle><circle cx="873" cy="82" r="4" fill="#a78bfa" opacity="0.45">
+        <animate attributeName="opacity" from="0" to="0.45" dur="1.2s" begin="0s" fill="freeze"/></circle>
+      <text x="634" y="140" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">products and open-source tools,</text><text x="634" y="161" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">3 launched on Product Hunt</text>
+    </g>
+<g>
+      <rect x="915.5" y="0.5" width="284" height="199" rx="14" fill="url(#bg)" stroke="#1e3a52"/>
+      <rect x="939" y="0.5" width="48" height="3" rx="1.5" fill="#fbbf24"/>
+      <text x="939" y="40" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1.5" fill="#fbbf24">RECOGNITION</text>
+      <text x="939" y="94" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="url(#num)" letter-spacing="-1">AI Wizard</text>
+      <path d="M1154,68 Q1156,80 1168,82 Q1156,84 1154,96 Q1152,84 1140,82 Q1152,80 1154,68Z" fill="#fbbf24" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite"/></path>
+      <circle cx="1169" cy="70" r="2" fill="#fbbf24"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/></circle>
+      <text x="939" y="140" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">from BBVA's engineering community</text><text x="939" y="161" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">for leading AI initiatives</text>
+    </g>
+</svg>
