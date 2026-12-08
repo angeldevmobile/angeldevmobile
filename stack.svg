@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 382" width="1200" height="382" role="img" aria-label="Tech stack: Rust, TypeScript, Python, Java, Tauri, DuckDB, Node.js, Spring Boot, React, Next.js, Three.js, PostgreSQL, GCP, AWS, Claude API and more">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#071426"/><stop offset="1" stop-color="#040b16"/>
+  </linearGradient>
+  <linearGradient id="num" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#67e8f9"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="2.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+<rect x="0.5" y="0.5" width="1199" height="381" rx="16" fill="url(#bg)" stroke="#1e3a52"/>
+<line x1="0" y1="52" x2="1200" y2="52" stroke="#1e3a52"/>
+<circle cx="28" cy="26" r="6" fill="#f87171" opacity="0.8"/>
+<circle cx="48" cy="26" r="6" fill="#fbbf24" opacity="0.8"/>
+<circle cx="68" cy="26" r="6" fill="#34d399" opacity="0.8"/>
+<text x="600" y="31" text-anchor="middle" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#64748b">~/angel/stack.toml</text>
+<text x="1160" y="31" text-anchor="end" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" fill="#22d3ee">● main</text>
+<text x="40" y="102" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#67e8f9">languages<tspan fill="#475569"> =</tspan></text><g>
+        <rect x="210" y="82" width="70" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="225" cy="97" r="4.5" fill="#f74c00"/>
+        <text x="237" y="102" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Rust</text></g><g>
+        <rect x="290" y="82" width="117" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="305" cy="97" r="4.5" fill="#3178c6"/>
+        <text x="317" y="102" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">TypeScript</text></g><g>
+        <rect x="417" y="82" width="85" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="432" cy="97" r="4.5" fill="#ffd43b"/>
+        <text x="444" y="102" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Python</text></g><g>
+        <rect x="512" y="82" width="70" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="527" cy="97" r="4.5" fill="#ed8b00"/>
+        <text x="539" y="102" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Java</text></g><g>
+        <rect x="592" y="82" width="117" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="607" cy="97" r="4.5" fill="#f7df1e"/>
+        <text x="619" y="102" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">JavaScript</text></g><g>
+        <rect x="719" y="82" width="70" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="734" cy="97" r="4.5" fill="#0175c2"/>
+        <text x="746" y="102" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Dart</text></g><text x="40" y="148" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#67e8f9">systems<tspan fill="#475569"> =</tspan></text><g>
+        <rect x="210" y="128" width="78" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="225" cy="143" r="4.5" fill="#ffc131"/>
+        <text x="237" y="148" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Tauri</text></g><g>
+        <rect x="298" y="128" width="78" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="313" cy="143" r="4.5" fill="#e2e8f0"/>
+        <text x="325" y="148" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Tokio</text></g><g>
+        <rect x="386" y="128" width="109" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="401" cy="143" r="4.5" fill="#f97316"/>
+        <text x="413" y="148" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Cranelift</text></g><g>
+        <rect x="505" y="128" width="85" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="520" cy="143" r="4.5" fill="#fff000"/>
+        <text x="532" y="148" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">DuckDB</text></g><g>
+        <rect x="600" y="128" width="125" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="615" cy="143" r="4.5" fill="#654ff0"/>
+        <text x="627" y="148" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">WebAssembly</text></g><g>
+        <rect x="735" y="128" width="70" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="750" cy="143" r="4.5" fill="#94a3b8"/>
+        <text x="762" y="148" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Axum</text></g><text x="40" y="194" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#67e8f9">backend<tspan fill="#475569"> =</tspan></text><g>
+        <rect x="210" y="174" width="93" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="225" cy="189" r="4.5" fill="#5fa04e"/>
+        <text x="237" y="194" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Node.js</text></g><g>
+        <rect x="313" y="174" width="85" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="328" cy="189" r="4.5" fill="#e0234e"/>
+        <text x="340" y="194" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">NestJS</text></g><g>
+        <rect x="408" y="174" width="93" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="423" cy="189" r="4.5" fill="#e2e8f0"/>
+        <text x="435" y="194" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Express</text></g><g>
+        <rect x="511" y="174" width="125" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="526" cy="189" r="4.5" fill="#6db33f"/>
+        <text x="538" y="194" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Spring Boot</text></g><g>
+        <rect x="646" y="174" width="93" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="661" cy="189" r="4.5" fill="#009688"/>
+        <text x="673" y="194" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">FastAPI</text></g><g>
+        <rect x="749" y="174" width="93" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="764" cy="189" r="4.5" fill="#e10098"/>
+        <text x="776" y="194" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">GraphQL</text></g><g>
+        <rect x="852" y="174" width="70" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="867" cy="189" r="4.5" fill="#4dd0e1"/>
+        <text x="879" y="194" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">gRPC</text></g><text x="40" y="240" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#67e8f9">frontend_3d<tspan fill="#475569"> =</tspan></text><g>
+        <rect x="210" y="220" width="78" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="225" cy="235" r="4.5" fill="#61dafb"/>
+        <text x="237" y="240" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">React</text></g><g>
+        <rect x="298" y="220" width="93" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="313" cy="235" r="4.5" fill="#e2e8f0"/>
+        <text x="325" y="240" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Next.js</text></g><g>
+        <rect x="401" y="220" width="101" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="416" cy="235" r="4.5" fill="#e2e8f0"/>
+        <text x="428" y="240" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Three.js</text></g><g>
+        <rect x="512" y="220" width="172" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="527" cy="235" r="4.5" fill="#22d3ee"/>
+        <text x="539" y="240" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">React Three Fiber</text></g><g>
+        <rect x="694" y="220" width="85" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="709" cy="235" r="4.5" fill="#a78bfa"/>
+        <text x="721" y="240" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Rapier</text></g><g>
+        <rect x="789" y="220" width="133" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="804" cy="235" r="4.5" fill="#61dafb"/>
+        <text x="816" y="240" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">React Native</text></g><g>
+        <rect x="932" y="220" width="101" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="947" cy="235" r="4.5" fill="#38bdf8"/>
+        <text x="959" y="240" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Tailwind</text></g><text x="40" y="286" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#67e8f9">data_cloud<tspan fill="#475569"> =</tspan></text><g>
+        <rect x="210" y="266" width="117" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="225" cy="281" r="4.5" fill="#4169e1"/>
+        <text x="237" y="286" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">PostgreSQL</text></g><g>
+        <rect x="337" y="266" width="101" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="352" cy="281" r="4.5" fill="#3ecf8e"/>
+        <text x="364" y="286" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Supabase</text></g><g>
+        <rect x="448" y="266" width="78" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="463" cy="281" r="4.5" fill="#dc382d"/>
+        <text x="475" y="286" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Redis</text></g><g>
+        <rect x="536" y="266" width="93" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="551" cy="281" r="4.5" fill="#47a248"/>
+        <text x="563" y="286" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">MongoDB</text></g><g>
+        <rect x="639" y="266" width="85" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="654" cy="281" r="4.5" fill="#a5b4fc"/>
+        <text x="666" y="286" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Prisma</text></g><g>
+        <rect x="734" y="266" width="62" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="749" cy="281" r="4.5" fill="#4285f4"/>
+        <text x="761" y="286" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">GCP</text></g><g>
+        <rect x="806" y="266" width="62" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="821" cy="281" r="4.5" fill="#ff9900"/>
+        <text x="833" y="286" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">AWS</text></g><g>
+        <rect x="878" y="266" width="85" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="893" cy="281" r="4.5" fill="#2496ed"/>
+        <text x="905" y="286" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Docker</text></g><g>
+        <rect x="973" y="266" width="149" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="988" cy="281" r="4.5" fill="#2088ff"/>
+        <text x="1000" y="286" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">GitHub Actions</text></g><text x="40" y="332" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#67e8f9">ai<tspan fill="#475569"> =</tspan></text><g>
+        <rect x="210" y="312" width="117" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="225" cy="327" r="4.5" fill="#d97757"/>
+        <text x="237" y="332" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">Claude API</text></g><g>
+        <rect x="337" y="312" width="85" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="352" cy="327" r="4.5" fill="#e2e8f0"/>
+        <text x="364" y="332" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">OpenAI</text></g><g>
+        <rect x="432" y="312" width="157" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="447" cy="327" r="4.5" fill="#4285f4"/>
+        <text x="459" y="332" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">GCP Document AI</text></g><g>
+        <rect x="599" y="312" width="117" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="614" cy="327" r="4.5" fill="#22d3ee"/>
+        <text x="626" y="332" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">LLM agents</text></g><g>
+        <rect x="726" y="312" width="62" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="741" cy="327" r="4.5" fill="#34d399"/>
+        <text x="753" y="332" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">RAG</text></g><g>
+        <rect x="798" y="312" width="164" height="30" rx="15" fill="#0b1220" stroke="#1e3a52"/>
+        <circle cx="813" cy="327" r="4.5" fill="#fbbf24"/>
+        <text x="825" y="332" font-family="'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#e2e8f0">LoRA fine-tuning</text></g>
+</svg>
