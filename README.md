@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ============ BANNER ============ -->
-<img src="./banner.svg" width="100%" alt="Angel Zapata · Full Stack & Systems Developer"/>
+<img src="./banner.svg" width="100%" alt="Angel Zapata · Full Stack"/>
 
 <!-- ============ TYPING EFFECT ============ -->
 <a href="https://angelzapata.dev/">
